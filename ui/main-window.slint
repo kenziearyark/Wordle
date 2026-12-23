@@ -1,0 +1,216 @@
+import { Palette, VerticalBox } from "std-widgets.slint";
+
+export component MainWindow inherits Window {
+    title: "Wordle";
+    width: 320px; height: 480px; 
+    background: Palette.background;
+
+    in property <string> guess1 : "ABCDE";
+
+    VerticalLayout {
+        alignment: end;
+        cross-axis-alignment: center;
+        y: -15px;
+
+        Rectangle {
+            width: 150px; height: 7px;
+            background: Palette.border;
+        }
+    }
+
+    HorizontalLayout {
+        padding: 26px;
+        Text {
+            font-weight: 800;
+            font-size: 40px;
+            letter-spacing: 37px;
+
+            text: guess1;
+        }
+    }
+
+    Rectangle {             // First line
+        HorizontalLayout {
+            padding: 15px;
+            spacing: 10px;
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border
+                ;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+        }
+    }
+
+    Rectangle {  
+        y: 90px;           // Second line
+        HorizontalLayout {
+            padding: 15px;
+            spacing: 10px;
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+        }
+    }
+
+    Rectangle {  
+        y: 180px;           // Second line
+        HorizontalLayout {
+            padding: 15px;
+            spacing: 10px;
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+        }
+    }
+
+    Rectangle {  
+        y: 270px;           // Second line
+        HorizontalLayout {
+            padding: 15px;
+            spacing: 10px;
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+        }
+    }
+
+    Rectangle {  
+        y: 360px;           // Second line
+        HorizontalLayout {
+            padding: 15px;
+            spacing: 10px;
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+            Rectangle {
+                width: 50px; height: 67px;
+                border-radius: 8px;
+                background: Palette.border;
+            }
+        }
+    }
+}
