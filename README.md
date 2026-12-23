@@ -15,7 +15,7 @@ A Wordle-style game built with C++20 and the Slint UI framework.
 ### Configure and compile
 
 ```sh
-cmake -S . -B build
+cmake -S . -B build -G Ninja
 cmake --build build --config Release
 ```
 
